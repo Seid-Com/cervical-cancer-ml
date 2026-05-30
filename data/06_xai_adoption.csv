@@ -1,0 +1,8 @@
+XAI_Method,N_Studies,Pct
+No XAI method,18,60.0
+SHAP,5,16.7
+Feature importance (built-in),4,13.3
+LIME,3,10.0
+Grad-CAM,3,10.0
+Saliency maps,2,6.7
+Counterfactual explanations,1,3.3

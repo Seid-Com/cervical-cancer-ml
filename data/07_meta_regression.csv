@@ -1,0 +1,6 @@
+Covariate,Coefficient,CI_Lower,CI_Upper,p_value,Significant
+Publication year,0.008,0.002,0.014,0.012,Yes
+Sample size (log),0.021,0.008,0.034,0.003,Yes
+External validation,0.042,0.018,0.066,0.001,Yes
+XAI use,0.015,-0.004,0.034,0.124,No
+Number of classes,-0.009,-0.019,0.001,0.071,No

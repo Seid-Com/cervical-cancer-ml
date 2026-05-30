@@ -1,0 +1,19 @@
+Country,N_Studies,Mean_AUC,Median_AUC,Setting
+Argentina,1,0.94,0.94,LMIC
+Brazil,2,0.86,0.86,LMIC
+China,5,0.956,0.96,HIC
+Denmark,1,0.89,0.89,HIC
+Egypt,1,0.89,0.89,LMIC
+Ethiopia,1,0.87,0.87,LMIC
+Germany,1,0.94,0.94,HIC
+India,4,0.905,0.915,HIC
+Japan,1,0.92,0.92,HIC
+Malaysia,1,0.92,0.92,LMIC
+Mexico,1,0.91,0.91,LMIC
+Nigeria,2,0.825,0.825,LMIC
+Pakistan,1,0.88,0.88,LMIC
+Russia,1,0.93,0.93,HIC
+South Korea,3,0.917,0.91,HIC
+Spain,1,0.93,0.93,HIC
+USA,2,0.905,0.905,HIC
+Vietnam,1,0.9,0.9,LMIC

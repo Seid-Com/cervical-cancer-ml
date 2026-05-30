@@ -1,0 +1,31 @@
+Study,Year,Country,Dataset,Modality,Model,Model_Category,AUC,Sensitivity,Specificity,Validation,ROB,XAI,Code,Data,Missing_Data,Class_Imbalance
+Singh et al.,2018,India,UCI,Clinical,XGBoost,Ensemble,0.91,0.88,0.89,Internal,High,No,No,Public,NR,Not addressed
+Zhang et al.,2022,China,SIPaKMeD,Image,CNN,Deep Learning,0.98,0.97,0.95,External,Low,Grad-CAM,Yes,Public,Imputed,SMOTE
+Silva et al.,2020,Brazil,Private,Image,SVM,Classical ML,0.87,0.85,0.84,Internal,Unclear,No,No,Private,NR,Not addressed
+Wu et al.,2021,USA,Herlev,Image,CNN,Deep Learning,0.96,0.94,0.93,Internal,Low,SHAP,Yes,Public,Complete case,Weighted loss
+Jantzen et al.,2005,Denmark,Herlev,Image,Ensemble,Ensemble,0.89,0.87,0.86,Internal,High,No,No,Public,NR,None needed
+Kumar et al.,2023,India,Private,Multimodal,Ensemble,Ensemble,0.95,0.93,0.94,External,Low,SHAP,Yes,Private,Imputed,SMOTE
+Park et al.,2022,South Korea,Multi-center,Image,CNN,Deep Learning,0.94,0.92,0.91,External,Unclear,Grad-CAM,Yes,Private,NR,Augmentation
+Chen et al.,2023,China,Private,Image,CNN,Deep Learning,0.93,0.91,0.92,Internal,Low,No,Yes,Private,Complete case,Weighted loss
+Li et al.,2021,USA,UCI,Clinical,RF,Classical ML,0.85,0.82,0.84,Internal,High,Feature importance,No,Public,NR,Not addressed
+Gupta et al.,2022,India,Private,Clinical,XGBoost,Ensemble,0.92,0.9,0.91,Internal,Low,SHAP,Yes,Private,Imputed,SMOTE
+Wang et al.,2023,China,SIPaKMeD,Image,ResNet,Deep Learning,0.97,0.95,0.93,Internal,Moderate,No,Yes,Public,NR,Augmentation
+Kim et al.,2022,South Korea,Private,Image,Ensemble,Ensemble,0.91,0.89,0.9,Internal,Moderate,No,No,Private,NR,None needed
+Liu et al.,2023,China,Private,Image,CNN,Deep Learning,0.94,0.92,0.91,Internal,Moderate,LIME,Yes,Private,NR,Weighted loss
+Patel et al.,2021,India,UCI,Clinical,SVM,Classical ML,0.84,0.81,0.83,Internal,High,No,No,Public,NR,Not addressed
+Gonzalez et al.,2022,Spain,Herlev,Image,CNN,Deep Learning,0.93,0.91,0.9,Internal,Moderate,LIME,No,Public,Complete case,SMOTE
+Ahmed et al.,2023,Egypt,Private,Clinical,XGBoost,Ensemble,0.89,0.87,0.88,Internal,High,No,No,Private,NR,Not addressed
+Tanaka et al.,2022,Japan,Private,Image,Ensemble,Ensemble,0.92,0.9,0.91,Internal,Moderate,No,No,Private,NR,Augmentation
+Ogunwale et al.,2023,Nigeria,Private,Clinical,RF,Classical ML,0.83,0.8,0.82,Internal,High,No,No,Private,NR,Not addressed
+Muller et al.,2021,Germany,Herlev,Image,CNN,Deep Learning,0.94,0.92,0.91,Internal,Low,Saliency maps,Yes,Public,Complete case,Weighted loss
+Chen W. et al.,2022,China,SIPaKMeD,Image,ResNet,Deep Learning,0.96,0.94,0.93,Internal,Low,Grad-CAM,Yes,Public,Imputed,SMOTE
+Rodriguez et al.,2023,Mexico,Private,Multimodal,Ensemble,Ensemble,0.91,0.89,0.9,Internal,Moderate,SHAP,No,Private,NR,SMOTE
+Lee et al.,2022,South Korea,UCI,Clinical,XGBoost,Ensemble,0.9,0.88,0.89,Internal,Moderate,Feature importance,No,Public,Complete case,Not addressed
+Hassan et al.,2023,Malaysia,Private,Image,CNN,Deep Learning,0.92,0.9,0.89,Internal,Moderate,No,No,Private,NR,Augmentation
+Okonkwo et al.,2022,Nigeria,Private,Clinical,SVM,Classical ML,0.82,0.79,0.81,Internal,High,No,No,Private,NR,Not addressed
+Petrova et al.,2023,Russia,Herlev,Image,CNN,Deep Learning,0.93,0.91,0.9,Internal,Moderate,No,No,Public,NR,Weighted loss
+Nguyen et al.,2022,Vietnam,Private,Image,Ensemble,Ensemble,0.9,0.88,0.89,Internal,High,No,No,Private,NR,Not addressed
+Silva R. et al.,2023,Brazil,Private,Clinical,RF,Classical ML,0.85,0.83,0.84,Internal,High,Feature importance,No,Private,NR,Not addressed
+Khan et al.,2022,Pakistan,UCI,Clinical,XGBoost,Ensemble,0.88,0.86,0.87,Internal,Moderate,SHAP,No,Public,Complete case,SMOTE
+Fernandez et al.,2023,Argentina,Private,Multimodal,CNN,Deep Learning,0.94,0.92,0.91,Internal,Low,LIME,Yes,Private,Imputed,SMOTE
+Abebe et al.,2024,Ethiopia,Private,Clinical,Ensemble,Ensemble,0.87,0.85,0.86,Internal,Moderate,No,No,Private,NR,SMOTE

@@ -1,0 +1,5 @@
+Model_Category,N_Studies,Pooled_AUC,CI_Lower,CI_Upper,I2_pct,Heterogeneity
+All Models,22,0.91,0.89,0.93,78.3,Substantial
+CNNs,8,0.95,0.93,0.97,64.2,Moderate
+Ensemble,7,0.93,0.9,0.95,71.5,Moderate
+Classical ML,7,0.86,0.83,0.89,69.8,Moderate
